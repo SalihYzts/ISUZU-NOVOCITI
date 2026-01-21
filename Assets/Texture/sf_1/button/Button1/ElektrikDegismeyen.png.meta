@@ -1,0 +1,871 @@
+fileFormatVersion: 2
+guid: 19d3ee6149b7e3c40a45b622da04f3f6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -836562085237068686
+    second: ElektrikDegismeyen_0
+  - first:
+      213: -8395080573352541542
+    second: ElektrikDegismeyen_1
+  - first:
+      213: -7233723653793552940
+    second: ElektrikDegismeyen_2
+  - first:
+      213: 8711238715782031251
+    second: ElektrikDegismeyen_3
+  - first:
+      213: -2174970715996154307
+    second: ElektrikDegismeyen_4
+  - first:
+      213: -7497965409793734443
+    second: ElektrikDegismeyen_5
+  - first:
+      213: -4142646931025411716
+    second: ElektrikDegismeyen_6
+  - first:
+      213: 7022565388397432082
+    second: ElektrikDegismeyen_7
+  - first:
+      213: 5582801601254329573
+    second: ElektrikDegismeyen_8
+  - first:
+      213: 2097703716584164407
+    second: ElektrikDegismeyen_9
+  - first:
+      213: -5152147178746177612
+    second: ElektrikDegismeyen_10
+  - first:
+      213: 5868737716942910017
+    second: ElektrikDegismeyen_11
+  - first:
+      213: -4324776816505123411
+    second: ElektrikDegismeyen_12
+  - first:
+      213: -7477192848051662461
+    second: ElektrikDegismeyen_13
+  - first:
+      213: -1030615372686410349
+    second: ElektrikDegismeyen_14
+  - first:
+      213: 3863020765542216680
+    second: ElektrikDegismeyen_15
+  - first:
+      213: 660859888556730955
+    second: ElektrikDegismeyen_16
+  - first:
+      213: -6119888008593246100
+    second: ElektrikDegismeyen_17
+  - first:
+      213: -4967507756713205381
+    second: ElektrikDegismeyen_18
+  - first:
+      213: 735530358155552394
+    second: ElektrikDegismeyen_19
+  - first:
+      213: 4058127323994139750
+    second: ElektrikDegismeyen_20
+  - first:
+      213: 6295639944923967114
+    second: ElektrikDegismeyen_21
+  - first:
+      213: 7451557973487036700
+    second: ElektrikDegismeyen_22
+  - first:
+      213: 3803719511297171766
+    second: ElektrikDegismeyen_23
+  - first:
+      213: 7789806904072909323
+    second: ElektrikDegismeyen_24
+  - first:
+      213: 7329621271617346787
+    second: ElektrikDegismeyen_25
+  - first:
+      213: 7589858715014674602
+    second: ElektrikDegismeyen_26
+  - first:
+      213: 6260267166487966738
+    second: ElektrikDegismeyen_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 118
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c62ec373fe364f0800000000000000
+      internalID: -836562085237068686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_1
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 100
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a920a8492beae7b80800000000000000
+      internalID: -8395080573352541542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_2
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 56
+        width: 35
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d56b4ca9a6ac9b90800000000000000
+      internalID: -7233723653793552940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_3
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 100
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39761d7357984e870800000000000000
+      internalID: 8711238715782031251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_4
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 44
+        width: 35
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d361c2448a3f0d1e0800000000000000
+      internalID: -2174970715996154307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_5
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 100
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8041b8f20e1f790800000000000000
+      internalID: -7497965409793734443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_6
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 52
+        width: 18
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c714e5e909c5286c0800000000000000
+      internalID: -4142646931025411716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_7
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 56
+        width: 39
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21dc16b730a257160800000000000000
+      internalID: 7022565388397432082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_8
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 100
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec0f363a781a7d40800000000000000
+      internalID: 5582801601254329573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_9
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 52
+        width: 18
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c04078a6a8c1d10800000000000000
+      internalID: 2097703716584164407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_10
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 57
+        width: 30
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b79d4c2075ef78b0800000000000000
+      internalID: -5152147178746177612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_11
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 57
+        width: 29
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142b1521cd1f17150800000000000000
+      internalID: 5868737716942910017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_12
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 57
+        width: 30
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad0e57266e4bf3c0800000000000000
+      internalID: -4324776816505123411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_13
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 57
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3811ac678bcab3890800000000000000
+      internalID: -7477192848051662461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_14
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 57
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d38fa67c482b1f0800000000000000
+      internalID: -1030615372686410349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_15
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 57
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3f91a4be43c9530800000000000000
+      internalID: 3863020765542216680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_16
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 57
+        width: 12
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a6ab73198db2900800000000000000
+      internalID: 660859888556730955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_17
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 57
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6870aed74ac11ba0800000000000000
+      internalID: -6119888008593246100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_18
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 57
+        width: 11
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71ac16a30edf0bb0800000000000000
+      internalID: -4967507756713205381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_19
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 57
+        width: 33
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a86a067b6f0253a00800000000000000
+      internalID: 735530358155552394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_20
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 57
+        width: 29
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c2affdc4d515830800000000000000
+      internalID: 4058127323994139750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_21
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 57
+        width: 30
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ee3f69c2b9e5750800000000000000
+      internalID: 6295639944923967114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_22
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 57
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19ace03f70496760800000000000000
+      internalID: 7451557973487036700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_23
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 57
+        width: 12
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63127181eb689c430800000000000000
+      internalID: 3803719511297171766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_24
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 57
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02b62a6b14fa1c60800000000000000
+      internalID: 7789806904072909323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_25
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 57
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec16e866bb08b560800000000000000
+      internalID: 7329621271617346787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_26
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 57
+        width: 11
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa83adbd948945960800000000000000
+      internalID: 7589858715014674602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElektrikDegismeyen_27
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 57
+        width: 28
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2147e81d1dfe0e650800000000000000
+      internalID: 6260267166487966738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ElektrikDegismeyen_0: -836562085237068686
+      ElektrikDegismeyen_1: -8395080573352541542
+      ElektrikDegismeyen_10: -5152147178746177612
+      ElektrikDegismeyen_11: 5868737716942910017
+      ElektrikDegismeyen_12: -4324776816505123411
+      ElektrikDegismeyen_13: -7477192848051662461
+      ElektrikDegismeyen_14: -1030615372686410349
+      ElektrikDegismeyen_15: 3863020765542216680
+      ElektrikDegismeyen_16: 660859888556730955
+      ElektrikDegismeyen_17: -6119888008593246100
+      ElektrikDegismeyen_18: -4967507756713205381
+      ElektrikDegismeyen_19: 735530358155552394
+      ElektrikDegismeyen_2: -7233723653793552940
+      ElektrikDegismeyen_20: 4058127323994139750
+      ElektrikDegismeyen_21: 6295639944923967114
+      ElektrikDegismeyen_22: 7451557973487036700
+      ElektrikDegismeyen_23: 3803719511297171766
+      ElektrikDegismeyen_24: 7789806904072909323
+      ElektrikDegismeyen_25: 7329621271617346787
+      ElektrikDegismeyen_26: 7589858715014674602
+      ElektrikDegismeyen_27: 6260267166487966738
+      ElektrikDegismeyen_3: 8711238715782031251
+      ElektrikDegismeyen_4: -2174970715996154307
+      ElektrikDegismeyen_5: -7497965409793734443
+      ElektrikDegismeyen_6: -4142646931025411716
+      ElektrikDegismeyen_7: 7022565388397432082
+      ElektrikDegismeyen_8: 5582801601254329573
+      ElektrikDegismeyen_9: 2097703716584164407
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

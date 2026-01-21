@@ -1,0 +1,1625 @@
+fileFormatVersion: 2
+guid: ea1a440b4666eb445887e4b302c265a3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2887125955546836559
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_0"
+  - first:
+      213: 707073616503744068
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_1"
+  - first:
+      213: 1759542232704642316
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_2"
+  - first:
+      213: -2652221222986354188
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_3"
+  - first:
+      213: 207083753727534032
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_4"
+  - first:
+      213: -5164052112361860521
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_5"
+  - first:
+      213: 8195956912792190214
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_6"
+  - first:
+      213: 6145142670984399599
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_7"
+  - first:
+      213: 1257291410852649774
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_8"
+  - first:
+      213: 2623150380134474715
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_9"
+  - first:
+      213: -6677898207644586861
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_10"
+  - first:
+      213: -7875573479891767020
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_11"
+  - first:
+      213: 668728872376471593
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_12"
+  - first:
+      213: 7106612413632875734
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_13"
+  - first:
+      213: 301063951591148300
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_14"
+  - first:
+      213: 2887760870001964900
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_15"
+  - first:
+      213: 6425554487311735488
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_16"
+  - first:
+      213: 6726135730366135621
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_17"
+  - first:
+      213: -6987395748638613937
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_18"
+  - first:
+      213: 4555476973511708234
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_19"
+  - first:
+      213: -1973880548830790170
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_20"
+  - first:
+      213: 8925716015990497553
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_21"
+  - first:
+      213: 8084739044934803668
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_22"
+  - first:
+      213: 4133674267036209989
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_23"
+  - first:
+      213: 2827378722099295789
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_24"
+  - first:
+      213: 8820920983344234147
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_25"
+  - first:
+      213: -8987725203209640173
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_26"
+  - first:
+      213: 6759012401234572305
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_27"
+  - first:
+      213: 4137689426124517219
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_28"
+  - first:
+      213: 2184551671526717807
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_29"
+  - first:
+      213: 2594476677002778739
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_30"
+  - first:
+      213: 8561607581432977656
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_31"
+  - first:
+      213: -463204319073304524
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_32"
+  - first:
+      213: 8101543513544072216
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_33"
+  - first:
+      213: 4474479158243982754
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_34"
+  - first:
+      213: 281491674558858166
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_35"
+  - first:
+      213: 4450546791713843470
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_36"
+  - first:
+      213: -2247163557800062108
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_37"
+  - first:
+      213: 7173834805761815975
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_38"
+  - first:
+      213: 5033578416744403008
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_39"
+  - first:
+      213: 3360173207127495904
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_40"
+  - first:
+      213: 2403836765244941274
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_41"
+  - first:
+      213: 3339947083477448033
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_42"
+  - first:
+      213: -5522112840234414519
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_43"
+  - first:
+      213: -3298404339895978373
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_44"
+  - first:
+      213: -2562316912959029660
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_45"
+  - first:
+      213: 7228258722837909156
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_46"
+  - first:
+      213: 222835440442590829
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_47"
+  - first:
+      213: 5856659980949594714
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_48"
+  - first:
+      213: -7192824301918467785
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_49"
+  - first:
+      213: 7011148417522714373
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_50"
+  - first:
+      213: 3255823630701427903
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_51"
+  - first:
+      213: 5213608246429420347
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_52"
+  - first:
+      213: -7334713232428464172
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_53"
+  - first:
+      213: 8024734759691118270
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_54"
+  - first:
+      213: 5600790946826255200
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_55"
+  - first:
+      213: 6110895559674385523
+    second: "Yang\u0131nDe\u011Fi\u015Fmeyen_56"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 139
+        width: 107
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b112d57d3edee7d0800000000000000
+      internalID: -2887125955546836559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_1"
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 211
+        width: 49
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446a1cd35b700d900800000000000000
+      internalID: 707073616503744068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_2"
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 210
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d68a396562b6810800000000000000
+      internalID: 1759542232704642316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_3"
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 211
+        width: 36
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1752a89da613bd0800000000000000
+      internalID: -2652221222986354188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_4"
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 195
+        width: 39
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d32faba395bfd200800000000000000
+      internalID: 207083753727534032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_5"
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 211
+        width: 12
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752d011d6f99558b0800000000000000
+      internalID: -5164052112361860521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_6"
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 211
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60db26d5363edb170800000000000000
+      internalID: 8195956912792190214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_7"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 69
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feace1e63bee74550800000000000000
+      internalID: 6145142670984399599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_8"
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 69
+        width: 6
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b950370ebc27110800000000000000
+      internalID: 1257291410852649774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_9"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 69
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3a8586f5d476420800000000000000
+      internalID: 2623150380134474715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_10"
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 69
+        width: 6
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c602f06f65353a0800000000000000
+      internalID: -6677898207644586861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_11"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 68
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411709885a754b290800000000000000
+      internalID: -7875573479891767020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_12"
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 79
+        width: 7
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9201c09cd5dc74900800000000000000
+      internalID: 668728872376471593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_13"
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 69
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc08f67652cf9260800000000000000
+      internalID: 7106612413632875734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_14"
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 99
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b0441a1189d2400800000000000000
+      internalID: 301063951591148300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_15"
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 68
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4677db41633631820800000000000000
+      internalID: 2887760870001964900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_16"
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 69
+        width: 6
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca122d13c72c2950800000000000000
+      internalID: 6425554487311735488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_17"
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 69
+        width: 6
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d39876fc8085d50800000000000000
+      internalID: 6726135730366135621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_18"
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 68
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e12516698c70f90800000000000000
+      internalID: -6987395748638613937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_19"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 68
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e03a4eb2e483f30800000000000000
+      internalID: 4555476973511708234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_20"
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 68
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed33e1591e5b94e0800000000000000
+      internalID: -1973880548830790170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_21"
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 68
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 111e0231d638edb70800000000000000
+      internalID: 8925716015990497553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_22"
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 69
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0e11b9353c23070800000000000000
+      internalID: 8084739044934803668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_23"
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 68
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 543dddf38d2cd5930800000000000000
+      internalID: 4133674267036209989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_24"
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 68
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26f938b7fddc3720800000000000000
+      internalID: 2827378722099295789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_25"
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 69
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aeb50c26e43a6a70800000000000000
+      internalID: 8820920983344234147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_26"
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 69
+        width: 6
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3172dd3fb8f254380800000000000000
+      internalID: -8987725203209640173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_27"
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 68
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114fb08d7f5dccd50800000000000000
+      internalID: 6759012401234572305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_28"
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 69
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36faa035c960c6930800000000000000
+      internalID: 4137689426124517219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_29"
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 68
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69f5d6cb26115e10800000000000000
+      internalID: 2184551671526717807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_30"
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 68
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37859c6aace610420800000000000000
+      internalID: 2594476677002778739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_31"
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 69
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f89a95ebb0f0d670800000000000000
+      internalID: 8561607581432977656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_32"
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 68
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430853f302e5299f0800000000000000
+      internalID: -463204319073304524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_33"
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 69
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c1a29d6e67e6070800000000000000
+      internalID: 8101543513544072216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_34"
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 69
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad750e661b881e30800000000000000
+      internalID: 4474479158243982754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_35"
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 68
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b38f45cf2f08e300800000000000000
+      internalID: 281491674558858166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_36"
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 41
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09ab502ab483cd30800000000000000
+      internalID: 4450546791713843470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_37"
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 11
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463df1176a870d0e0800000000000000
+      internalID: -2247163557800062108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_38"
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 41
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a534ca4fb49e8360800000000000000
+      internalID: 7173834805761815975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_39"
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 10
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0409f17a6ecdad540800000000000000
+      internalID: 5033578416744403008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_40"
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 10
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e49e9a9abbb1ae20800000000000000
+      internalID: 3360173207127495904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_41"
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 41
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3e27a4dc42c5120800000000000000
+      internalID: 2403836765244941274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_42"
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 11
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16576473d20e95e20800000000000000
+      internalID: 3339947083477448033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_43"
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 11
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e443411a38d53b0800000000000000
+      internalID: -5522112840234414519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_44"
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 10
+        width: 16
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76b4e28ab6b932d0800000000000000
+      internalID: -3298404339895978373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_45"
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 10
+        width: 16
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ef919e752d07cd0800000000000000
+      internalID: -2562316912959029660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_46"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 11
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae4f5fe20fef4460800000000000000
+      internalID: 7228258722837909156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_47"
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 11
+        width: 6
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66c2f607aba71300800000000000000
+      internalID: 222835440442590829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_48"
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 10
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a522fb60939074150800000000000000
+      internalID: 5856659980949594714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_49"
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 11
+        width: 6
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7394a581864fd2c90800000000000000
+      internalID: -7192824301918467785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_50"
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 11
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507cbfdc65a9c4160800000000000000
+      internalID: 7011148417522714373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_51"
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 10
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbcf74f87520f2d20800000000000000
+      internalID: 3255823630701427903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_52"
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 10
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b0976c3157a5840800000000000000
+      internalID: 5213608246429420347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_53"
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 11
+        width: 6
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d78eb31d2dd53a90800000000000000
+      internalID: -7334713232428464172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_54"
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 10
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb66e104fb59d5f60800000000000000
+      internalID: 8024734759691118270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_55"
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 10
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b7dce11b10abd40800000000000000
+      internalID: 5600790946826255200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Yang\u0131nDe\u011Fi\u015Fmeyen_56"
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 10
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37457e572234ec450800000000000000
+      internalID: 6110895559674385523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_0": -2887125955546836559
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_1": 707073616503744068
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_10": -6677898207644586861
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_11": -7875573479891767020
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_12": 668728872376471593
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_13": 7106612413632875734
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_14": 301063951591148300
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_15": 2887760870001964900
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_16": 6425554487311735488
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_17": 6726135730366135621
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_18": -6987395748638613937
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_19": 4555476973511708234
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_2": 1759542232704642316
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_20": -1973880548830790170
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_21": 8925716015990497553
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_22": 8084739044934803668
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_23": 4133674267036209989
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_24": 2827378722099295789
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_25": 8820920983344234147
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_26": -8987725203209640173
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_27": 6759012401234572305
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_28": 4137689426124517219
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_29": 2184551671526717807
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_3": -2652221222986354188
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_30": 2594476677002778739
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_31": 8561607581432977656
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_32": -463204319073304524
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_33": 8101543513544072216
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_34": 4474479158243982754
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_35": 281491674558858166
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_36": 4450546791713843470
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_37": -2247163557800062108
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_38": 7173834805761815975
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_39": 5033578416744403008
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_4": 207083753727534032
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_40": 3360173207127495904
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_41": 2403836765244941274
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_42": 3339947083477448033
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_43": -5522112840234414519
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_44": -3298404339895978373
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_45": -2562316912959029660
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_46": 7228258722837909156
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_47": 222835440442590829
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_48": 5856659980949594714
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_49": -7192824301918467785
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_5": -5164052112361860521
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_50": 7011148417522714373
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_51": 3255823630701427903
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_52": 5213608246429420347
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_53": -7334713232428464172
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_54": 8024734759691118270
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_55": 5600790946826255200
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_56": 6110895559674385523
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_6": 8195956912792190214
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_7": 6145142670984399599
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_8": 1257291410852649774
+      "Yang\u0131nDe\u011Fi\u015Fmeyen_9": 2623150380134474715
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

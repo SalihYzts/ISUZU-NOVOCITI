@@ -1,0 +1,1781 @@
+fileFormatVersion: 2
+guid: e8deb3c3dc44d5147a429301715c97d8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1071321695313097677
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_0"
+  - first:
+      213: -3617692926305288090
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_1"
+  - first:
+      213: 4025391881723763514
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_2"
+  - first:
+      213: -6257079116466135501
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_3"
+  - first:
+      213: 1547991144426083509
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_4"
+  - first:
+      213: 6083318241052997029
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_5"
+  - first:
+      213: 5135574279072026336
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_6"
+  - first:
+      213: 7243366331471191230
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_7"
+  - first:
+      213: -5596870869957871252
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_8"
+  - first:
+      213: 6531191292523188101
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_9"
+  - first:
+      213: 4774242608803446392
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_10"
+  - first:
+      213: -4058270478725654840
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_11"
+  - first:
+      213: 6680320976562835829
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_12"
+  - first:
+      213: 2563357728337774151
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_13"
+  - first:
+      213: 2588933770599570854
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_14"
+  - first:
+      213: -3012879951236643068
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_15"
+  - first:
+      213: -7083896853523248053
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_16"
+  - first:
+      213: -3695647573766456108
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_17"
+  - first:
+      213: -1322631131047050389
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_18"
+  - first:
+      213: -2649265739882921680
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_19"
+  - first:
+      213: -5622644883081715718
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_20"
+  - first:
+      213: -1569850973885551336
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_21"
+  - first:
+      213: 587195017464949079
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_22"
+  - first:
+      213: 3022291021153525828
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_23"
+  - first:
+      213: 588862823791285916
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_24"
+  - first:
+      213: -991105657046015941
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_25"
+  - first:
+      213: 2329313016849475026
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_26"
+  - first:
+      213: -3995682369993629874
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_27"
+  - first:
+      213: 8400030747362354495
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_28"
+  - first:
+      213: 3249621502919807478
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_29"
+  - first:
+      213: -2840891506956549335
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_30"
+  - first:
+      213: 1736075737831592286
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_31"
+  - first:
+      213: -3112450278088268338
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_32"
+  - first:
+      213: -3194171115778378213
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_33"
+  - first:
+      213: 852109948214676789
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_34"
+  - first:
+      213: 9063101333833017032
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_35"
+  - first:
+      213: 6173315108986869897
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_36"
+  - first:
+      213: -1565218206561818230
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_37"
+  - first:
+      213: 8068131581626140598
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_38"
+  - first:
+      213: 7773046828504644319
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_39"
+  - first:
+      213: 2836055136266445558
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_40"
+  - first:
+      213: -8856143119165147885
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_41"
+  - first:
+      213: 4538415795938764023
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_42"
+  - first:
+      213: -7768164397806852035
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_43"
+  - first:
+      213: 7379195760989527716
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_44"
+  - first:
+      213: -4736476615473597031
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_45"
+  - first:
+      213: 1142887053865176158
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_46"
+  - first:
+      213: 4691092838512215447
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_47"
+  - first:
+      213: 2215626880840621668
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_48"
+  - first:
+      213: -6342710976380053343
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_49"
+  - first:
+      213: -9143137381413255546
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_50"
+  - first:
+      213: 7847564192842531935
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_51"
+  - first:
+      213: 2409463579470799478
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_52"
+  - first:
+      213: 8458784266506332546
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_53"
+  - first:
+      213: -7846466803981566421
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_54"
+  - first:
+      213: 5215130854938279943
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_55"
+  - first:
+      213: -8784211507464058045
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_56"
+  - first:
+      213: -1937484331479779978
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_57"
+  - first:
+      213: -4616449258906817029
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_58"
+  - first:
+      213: 8512775137244273448
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_59"
+  - first:
+      213: -9074843949225773813
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_60"
+  - first:
+      213: 3259737028579835135
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_61"
+  - first:
+      213: -4638862213891326062
+    second: "SuyaBatmaDe\u011Fi\u015Fmeyen_62"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 155
+        width: 137
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c81be1896e121f0800000000000000
+      internalID: -1071321695313097677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_1"
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 210
+        width: 42
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660412d637f5bcdc0800000000000000
+      internalID: -3617692926305288090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_2"
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 210
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3bd2e7c6901dd730800000000000000
+      internalID: 4025391881723763514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_3"
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 196
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e558be1b36a29a0800000000000000
+      internalID: -6257079116466135501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_4"
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 210
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b497f68eb19b7510800000000000000
+      internalID: 1547991144426083509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_5"
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 211
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a53e9d95b94c6450800000000000000
+      internalID: 6083318241052997029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_6"
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 210
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee88bde899354740800000000000000
+      internalID: 5135574279072026336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_7"
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 210
+        width: 25
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc5d5d2d4b958460800000000000000
+      internalID: 7243366331471191230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_8"
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 211
+        width: 57
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69fd66e89be352b0800000000000000
+      internalID: -5596870869957871252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_9"
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 210
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f08f670e373aa50800000000000000
+      internalID: 6531191292523188101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_10"
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 69
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e73419b54814240800000000000000
+      internalID: 4774242608803446392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_11"
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 69
+        width: 6
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c65a1150802ea7c0800000000000000
+      internalID: -4058270478725654840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_12"
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 99
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5715e99c88445bc50800000000000000
+      internalID: 6680320976562835829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_13"
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 69
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74643ddc540e29320800000000000000
+      internalID: 2563357728337774151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_14"
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 69
+        width: 6
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad999f2c8dbde320800000000000000
+      internalID: 2588933770599570854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_15"
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 99
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407c4a3b5a91036d0800000000000000
+      internalID: -3012879951236643068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_16"
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 68
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c4d340851f0bd90800000000000000
+      internalID: -7083896853523248053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_17"
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 99
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dcbd9eac1c66bcc0800000000000000
+      internalID: -3695647573766456108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_18"
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 79
+        width: 6
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6341117ef115ade0800000000000000
+      internalID: -1322631131047050389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_19"
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 69
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0318aa298daeb3bd0800000000000000
+      internalID: -2649265739882921680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_20"
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 68
+        width: 16
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff1fb5d44a58f1b0800000000000000
+      internalID: -5622644883081715718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_21"
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 69
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d204f4bd4c63ae0800000000000000
+      internalID: -1569850973885551336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_22"
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 68
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759a0edd1c2262800800000000000000
+      internalID: 587195017464949079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_23"
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 69
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44065b3cba551f920800000000000000
+      internalID: 3022291021153525828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_24"
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 68
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9653894e9f0c2800800000000000000
+      internalID: 588862823791285916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_25"
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 68
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3064e0f7a2ee32f0800000000000000
+      internalID: -991105657046015941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_26"
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 68
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d5a10cf8d1635020800000000000000
+      internalID: 2329313016849475026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_27"
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 69
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f1d35fd0c7c88c0800000000000000
+      internalID: -3995682369993629874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_28"
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 69
+        width: 6
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3564ee9577e29470800000000000000
+      internalID: 8400030747362354495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_29"
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 68
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f191082a89f81d20800000000000000
+      internalID: 3249621502919807478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_30"
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 69
+        width: 6
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9234e62e9302398d0800000000000000
+      internalID: -2840891506956549335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_31"
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 69
+        width: 6
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5150a87fa7c71810800000000000000
+      internalID: 1736075737831592286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_32"
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 69
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec5ab7966fa5ec4d0800000000000000
+      internalID: -3112450278088268338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_33"
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 68
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16773c2b460ca3d0800000000000000
+      internalID: -3194171115778378213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_34"
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 69
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d89e4bb7d43db00800000000000000
+      internalID: 852109948214676789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_35"
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 68
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c66c7e05aa96cd70800000000000000
+      internalID: 9063101333833017032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_36"
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 68
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988d6bd42650ca550800000000000000
+      internalID: 6173315108986869897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_37"
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 69
+        width: 6
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89a8e1855a374ae0800000000000000
+      internalID: -1565218206561818230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_38"
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 59
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7cfeb3de2c7ff60800000000000000
+      internalID: 8068131581626140598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_39"
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 68
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdafe7b38e86fdb60800000000000000
+      internalID: 7773046828504644319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_40"
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 69
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f26590de11bb5720800000000000000
+      internalID: 2836055136266445558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_41"
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 59
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315342641c8a81580800000000000000
+      internalID: -8856143119165147885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_42"
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 68
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f4a3ffee11bbfe30800000000000000
+      internalID: 4538415795938764023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_43"
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 69
+        width: 6
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38e2ef33afe13490800000000000000
+      internalID: -7768164397806852035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_44"
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 69
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae59dda27b286660800000000000000
+      internalID: 7379195760989527716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_45"
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 68
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99570c7fc97a44eb0800000000000000
+      internalID: -4736476615473597031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_46"
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 69
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5cc60068b95cdf00800000000000000
+      internalID: 1142887053865176158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_47"
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 68
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79546e7051c1a1140800000000000000
+      internalID: 4691092838512215447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_48"
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 10
+        width: 16
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46edf43c8ec7fbe10800000000000000
+      internalID: 2215626880840621668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_49"
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 11
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a855ebd8f92af7a0800000000000000
+      internalID: -6342710976380053343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_50"
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 11
+        width: 6
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68684487efc0d1180800000000000000
+      internalID: -9143137381413255546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_51"
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 41
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5444722e0628ec60800000000000000
+      internalID: 7847564192842531935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_52"
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 10
+        width: 16
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67229911c52207120800000000000000
+      internalID: 2409463579470799478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_53"
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 10
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 289e5cc4973a36570800000000000000
+      internalID: 8458784266506332546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_54"
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 10
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2eb8ce9300cb1390800000000000000
+      internalID: -7846466803981566421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_55"
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70086c1b1eddf5840800000000000000
+      internalID: 5215130854938279943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_56"
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 10
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34bc4b9bc26381680800000000000000
+      internalID: -8784211507464058045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_57"
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 10
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6753348044cac15e0800000000000000
+      internalID: -1937484331479779978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_58"
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 11
+        width: 6
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd6e37abd31fefb0800000000000000
+      internalID: -4616449258906817029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_59"
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 1
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82bd83c72e3732670800000000000000
+      internalID: 8512775137244273448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_60"
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 10
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b057b4e328daf0280800000000000000
+      internalID: -9074843949225773813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_61"
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 10
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc30b18e89ec3d20800000000000000
+      internalID: 3259737028579835135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SuyaBatmaDe\u011Fi\u015Fmeyen_62"
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 10
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f760be4637f9fb0800000000000000
+      internalID: -4638862213891326062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_0": -1071321695313097677
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_1": -3617692926305288090
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_10": 4774242608803446392
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_11": -4058270478725654840
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_12": 6680320976562835829
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_13": 2563357728337774151
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_14": 2588933770599570854
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_15": -3012879951236643068
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_16": -7083896853523248053
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_17": -3695647573766456108
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_18": -1322631131047050389
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_19": -2649265739882921680
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_2": 4025391881723763514
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_20": -5622644883081715718
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_21": -1569850973885551336
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_22": 587195017464949079
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_23": 3022291021153525828
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_24": 588862823791285916
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_25": -991105657046015941
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_26": 2329313016849475026
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_27": -3995682369993629874
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_28": 8400030747362354495
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_29": 3249621502919807478
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_3": -6257079116466135501
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_30": -2840891506956549335
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_31": 1736075737831592286
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_32": -3112450278088268338
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_33": -3194171115778378213
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_34": 852109948214676789
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_35": 9063101333833017032
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_36": 6173315108986869897
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_37": -1565218206561818230
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_38": 8068131581626140598
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_39": 7773046828504644319
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_4": 1547991144426083509
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_40": 2836055136266445558
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_41": -8856143119165147885
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_42": 4538415795938764023
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_43": -7768164397806852035
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_44": 7379195760989527716
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_45": -4736476615473597031
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_46": 1142887053865176158
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_47": 4691092838512215447
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_48": 2215626880840621668
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_49": -6342710976380053343
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_5": 6083318241052997029
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_50": -9143137381413255546
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_51": 7847564192842531935
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_52": 2409463579470799478
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_53": 8458784266506332546
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_54": -7846466803981566421
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_55": 5215130854938279943
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_56": -8784211507464058045
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_57": -1937484331479779978
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_58": -4616449258906817029
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_59": 8512775137244273448
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_6": 5135574279072026336
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_60": -9074843949225773813
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_61": 3259737028579835135
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_62": -4638862213891326062
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_7": 7243366331471191230
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_8": -5596870869957871252
+      "SuyaBatmaDe\u011Fi\u015Fmeyen_9": 6531191292523188101
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
